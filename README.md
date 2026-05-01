@@ -8,7 +8,13 @@ Features: dark/light theme toggle, language switcher, animated hero text, projec
 
 ## Preview
 
-![Resume Website Template Preview](preview.gif)
+**Chinese (中文)**
+
+![Resume Website Template Preview - Chinese](preview.gif)
+
+**English**
+
+![Resume Website Template Preview - English](preview-en.gif)
 
 ## Tech Stack
 
