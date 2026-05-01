@@ -1,12 +1,14 @@
 # Resume Website Template
 
+[简体中文](README.zh.md) | English
+
 A bilingual (Chinese / English) personal resume website built with **Next.js**, **TypeScript**, **Tailwind CSS**, and **shadcn/ui**.
 
 Features: dark/light theme toggle, language switcher, animated hero text, project showcase cards, profile timeline, and a responsive layout.
 
 ## Preview
 
-> Add a screenshot here after deploying your own version.
+![Resume Website Template Preview](preview.gif)
 
 ## Tech Stack
 
