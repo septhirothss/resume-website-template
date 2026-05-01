@@ -1,0 +1,37 @@
+node_modules/
+.npm-cache/
+.next/
+.claude/
+.DS_Store
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+pnpm-debug.log
+*.log
+*.tsbuildinfo
+coverage/
+*.code-workspace
+.vscode/
+.idea/
+*.docx
+*.sublime-project
+*.sublime-workspace
+
+interview-prep-commodity-knowledge.md
+interview-mock-record-01.md
+interview-mock-record-02.md
+
+# Build output
+out/
+
+# Personal photos — replace with your own
+data/NZPhoto*.jpg
+data/NZPhoto*.png
+
+# Personal docx generator — contains individual resume content
+generate-resume.js
